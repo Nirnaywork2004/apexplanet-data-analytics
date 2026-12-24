@@ -26,8 +26,9 @@ dist/
 .env.*
 *.secret
 
-# Data files (keep raw/large CSVs and local DBs out of Git)
+# Data files (keep raw/large CSVs and local DBs out of Git; track cleaned output)
 data/*.csv
+!data/cleaned_dataset.csv
 data/*.tsv
 data/*.xlsx
 data/*.xls
